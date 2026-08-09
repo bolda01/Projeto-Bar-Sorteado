@@ -1,0 +1,15 @@
+# Ignora a pasta do ambiente virtual
+venv/
+env/
+
+# Ignora arquivos temporarios do Python
+__pycache__/
+*.pyc
+
+# Ignora arquivos com senhas e chaves de API (MUITO IMPORTANTE)
+.env
+
+# Ignora pastas do editor de codigo (como configuracoees do VS Code)
+.vscode/
+
+dados_gigantes.txt
